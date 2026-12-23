@@ -36,7 +36,7 @@ type Achievement = {
 }
 
 const professionalSummary: ProfessionalSummary = {
-  text: 'Senior Technical Product Manager and Product Owner with 8+ years of experience turning complex operational processes into measurable product outcomes. At Oracle I lead the Simphony POS roadmap across 24+ countries; at Fruition I cut account creation time by 44% and raised activation by 36% in consumer SaaS; at Dell Technologies I led 9+ R&D products with squads of 40+, improving decision-making efficiency by 46%. Computer engineer by training, data-driven by habit: advanced SQL, log analysis, analytics instrumentation, A/B testing and AI automation are core to how I work. Based in Fortaleza, Brazil, working remotely in English (C2).',
+  text: 'Senior Technical Product Manager and Product Owner with 8+ years of experience turning complex operational processes into measurable product outcomes. At Oracle I lead the Simphony POS roadmap across 24+ countries; at Fruition I cut account creation time by 44% and raised activation by 36% in consumer SaaS; at Dell Technologies I led 9+ R&D products with squads of 40+, improving decision-making efficiency by 46%. Computer engineer by training, data-driven by habit: advanced SQL, log analysis, analytics instrumentation, A/B testing and AI automation are core to how I work. Based in Fortaleza, Brazil, working remotely in English (C2). I am looking for remote senior Product Manager or Product Owner roles where process diagnosis, data and AI automation create measurable impact: AI products, SaaS, platforms, fintech, analytics, APIs and B2B, working in English with distributed teams.',
 }
 
 const experience: Experience[] = [
@@ -195,7 +195,7 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
 export default function ResumePage() {
   return (
     <section>
-      <h1 className="mb-8 text-2xl font-semibold tracking-tighter">Resume</h1>
+      <h1 className="mb-8 text-2xl font-semibold tracking-tighter">resume</h1>
 
       {/* Professional Summary */}
       <div className="mb-6">
@@ -212,7 +212,7 @@ export default function ResumePage() {
           download
           className="inline-block rounded-md border border-neutral-300 px-4 py-2 text-sm font-medium hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-800"
         >
-          Download resume
+          download resume
         </a>
       </div>
       {/* Experience */}
@@ -261,18 +261,6 @@ export default function ResumePage() {
         </ul>
       </div>
 
-      {/* Certifications and languages */}
-      <div className="mb-10">
-        <SectionTitle>Certifications and languages</SectionTitle>
-        <ul className="list-disc space-y-2 pl-5 text-neutral-800 dark:text-neutral-200">
-          {certifications.map((item) => (
-            <li key={item} className="leading-relaxed">
-              {item}
-            </li>
-          ))}
-        </ul>
-      </div>
-
       {/* Skills */}
       <div className="mb-10">
         <SectionTitle>Skills</SectionTitle>
@@ -293,6 +281,13 @@ export default function ResumePage() {
             </div>
           ))}
         </div>
+        <ul className="mt-6 list-disc space-y-2 pl-5 text-neutral-800 dark:text-neutral-200">
+          {certifications.map((item) => (
+            <li key={item} className="leading-relaxed">
+              {item}
+            </li>
+          ))}
+        </ul>
       </div>
 
       {/* Achievements */}
@@ -308,17 +303,6 @@ export default function ResumePage() {
         </ul>
       </div>
 
-      {/* What I am looking for */}
-      <div>
-        <SectionTitle>What I am looking for</SectionTitle>
-        <p className="leading-relaxed text-neutral-800 dark:text-neutral-200">
-          Remote senior Product Manager or Product Owner roles where process
-          diagnosis, data and AI automation create measurable impact: AI
-          products, SaaS, platforms, fintech, analytics, APIs and B2B. Based
-          in Fortaleza, Brazil (UTC-3), working in English with distributed
-          teams.
-        </p>
-      </div>
     </section>
   )
 }

@@ -2,17 +2,15 @@ export default function Page() {
   return (
     <section className="flex justify-center px-6">
       <div className="w-full max-w-4xl">
-        <h1 className="mb-2 text-3xl font-semibold tracking-tighter">
-          Hi, I’m Paulo Machado.
+        <h1 className="mb-8 text-3xl font-semibold tracking-tighter">
+          Hi, I’m Paulo!
         </h1>
-        <p className="mb-8 text-lg text-neutral-600 dark:text-neutral-400">
-          Senior Technical Product Manager | Product Owner
-        </p>
 
         <div className="space-y-6 text-base leading-relaxed text-neutral-700 dark:text-neutral-300">
           <p>
-            I find where complex processes break, diagnose them with data, and
-            own the fix end to end. Over 8+ years I have shipped B2B platforms,
+            I am a Senior Technical Product Manager and Product Owner. I find
+            where complex processes break, diagnose them with data, and own
+            the fix end to end. Over 8+ years I have shipped B2B platforms,
             consumer SaaS and AI-driven automation at Oracle, Dell Technologies
             and Fruition, working remotely with distributed teams across Latin
             America, EMEA and the United States.
@@ -50,20 +48,11 @@ export default function Page() {
             data and the code: advanced SQL, log analysis, APIs, analytics and
             experimentation are part of my weekly toolkit. I am currently
             completing an M.Sc. in Computer Science (AI and Software
-            Engineering) at UECE, and I work in English at C2 level.
-          </p>
-
-          <p>
-            I am open to remote senior Product Manager and Product Owner roles
-            in AI, SaaS, platforms, fintech, analytics and B2B products. If you
-            are hiring for a team that needs process diagnosis, measurable
-            impact and end-to-end ownership, let’s talk.
-          </p>
-
-          <p>
-            <a href="/resume" className="underline">See my resume</a>
-            {' · '}
-            <a href="/projects" className="underline">View projects</a>
+            Engineering) at UECE, and I work in English at C2 level. I am open
+            to remote senior Product Manager and Product Owner roles in AI,
+            SaaS, platforms, fintech, analytics and B2B products. If you are
+            hiring for a team that needs process diagnosis, measurable impact
+            and end-to-end ownership, let’s talk.
           </p>
         </div>
       </div>
