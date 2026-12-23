@@ -11,15 +11,15 @@ import { baseUrl } from './sitemap'
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: 'paulo machado / product manager',
-    template: '%s | paulo machado',
+    default: 'Paulo Machado | Senior Technical Product Manager',
+    template: '%s | Paulo Machado',
   },
-  description: 'paulo machado',
+  description: 'Senior Technical Product Manager and Product Owner with 8+ years across Oracle, Dell Technologies and consumer SaaS. I turn complex processes into measurable outcomes: 44% faster account creation, 46% better decision-making efficiency, products rolled out across 24+ countries. Based in Fortaleza, Brazil, working remotely in English (C2).',
   openGraph: {
-    title: 'paulo machado / product manager',
-    description: 'paulo machado',
+    title: 'Paulo Machado | Senior Technical Product Manager',
+    description: '8+ years building B2B platforms, consumer SaaS and AI-driven automation. Oracle, Dell Technologies, Fruition. Remote, English C2, based in Brazil.',
     url: baseUrl,
-    siteName: 'paulo machado / product manager',
+    siteName: 'Paulo Machado | Senior Technical Product Manager',
     locale: 'en_US',
     type: 'website',
   },
