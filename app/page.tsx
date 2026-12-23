@@ -64,12 +64,6 @@ export default function Page() {
             <a href="/resume" className="underline">See my resume</a>
             {' · '}
             <a href="/projects" className="underline">View projects</a>
-            {' · '}
-            <a href="https://calendly.com/paulomachadof/call-me" target="_blank" rel="noopener noreferrer" className="underline">Book a call</a>
-            {' · '}
-            <a href="https://www.linkedin.com/in/paulomachadof/" target="_blank" rel="noopener noreferrer" className="underline">LinkedIn</a>
-            {' · '}
-            <a href="https://github.com/paulomachadof" target="_blank" rel="noopener noreferrer" className="underline">GitHub</a>
           </p>
         </div>
       </div>
