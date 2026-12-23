@@ -31,19 +31,17 @@ export default function Footer() {
               href="https://www.linkedin.com/in/paulomachadof/"
             >
               <ArrowIcon />
-              <span className="ml-2 h-7">linkedin</span>
+              <span className="ml-2 h-7">LinkedIn</span>
             </a>
           </li>
 
           <li>
             <a
               className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
-              rel="noopener noreferrer"
-              target="_blank"
               href="mailto:paulomachadof3@gmail.com"
             >
               <ArrowIcon />
-              <span className="ml-2 h-7">email</span>
+              <span className="ml-2 h-7">Email</span>
             </a>
           </li>
 
@@ -55,14 +53,25 @@ export default function Footer() {
               href="https://calendly.com/paulomachadof/call-me"
             >
               <ArrowIcon />
-              <span className="ml-2 h-7">calendar</span>
+              <span className="ml-2 h-7">Book a call</span>
+            </a>
+          </li>
+          <li>
+            <a
+              className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/paulomachadof"
+            >
+              <ArrowIcon />
+              <span className="ml-2 h-7">GitHub</span>
             </a>
           </li>
         </ul>
       </footer>
 
       <div className="fixed bottom-0 left-0 right-0 border-t border-neutral-200 bg-white px-4 py-2 text-center text-xs text-neutral-500 dark:border-neutral-800 dark:bg-black dark:text-neutral-400">
-        MIT Licensed
+        Paulo Machado · Fortaleza, Brazil · Remote, English C2
       </div>
     </>
   )

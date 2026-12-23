@@ -1,6 +1,6 @@
 import { getProjects } from 'app/projects/utils'
 
-export const baseUrl = 'https://portfolio-blog-starter.vercel.app'
+export const baseUrl = 'https://paulomachado.vercel.app'
 
 export default async function sitemap() {
   const projects = getProjects().map((project) => ({
@@ -8,7 +8,7 @@ export default async function sitemap() {
     lastModified: project.metadata.publishedAt,
   }))
 
-  const routes = ['', '/resume', '/projects'].map((route) => ({
+  const routes = ['', '/resume', '/projects', '/contact'].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date().toISOString().split('T')[0],
   }))
