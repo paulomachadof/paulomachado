@@ -31,16 +31,9 @@ export function Projects() {
               <p className="text-neutral-600 dark:text-neutral-400 w-[100px] tabular-nums">
                 {formatDate(publishedAt, false) || '—'}
               </p>
-              <div>
-                <p className="text-neutral-900 dark:text-neutral-100 tracking-tight">
-                  {project.metadata.title}
-                </p>
-                {project.metadata.summary && (
-                  <p className="text-sm text-neutral-600 dark:text-neutral-400">
-                    {project.metadata.summary}
-                  </p>
-                )}
-              </div>
+              <p className="text-neutral-900 dark:text-neutral-100 tracking-tight">
+                {project.metadata.title}
+              </p>
             </div>
           </Link>
         )

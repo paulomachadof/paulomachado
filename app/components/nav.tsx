@@ -2,16 +2,16 @@ import Link from 'next/link'
 
 const navItems = {
   '/': {
-    name: 'Home',
+    name: 'home',
   },
   '/resume': {
-    name: 'Resume',
+    name: 'resume',
   },
   '/projects': {
-    name: 'Projects',
+    name: 'projects',
   },
   '/contact': {
-    name: 'Contact',
+    name: 'contact',
   },
 }
 

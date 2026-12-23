@@ -9,13 +9,9 @@ export const metadata = {
 export default function Page() {
   return (
     <section>
-      <h1 className="font-semibold text-2xl mb-4 tracking-tighter">
-        Projects
+      <h1 className="font-semibold text-2xl mb-8 tracking-tighter">
+        projects
       </h1>
-      <p className="mb-8 text-neutral-600 dark:text-neutral-400">
-        Selected work that shows how I diagnose problems, build with data, and
-        measure the result.
-      </p>
       <Projects />
     </section>
   )
